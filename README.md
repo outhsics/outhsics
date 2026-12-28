@@ -3,6 +3,12 @@
 深圳 · 9 年开发经验 · [ourship.win](https://ourship.win) · 聚焦产品交付、企业 AI 提效工具与工程排障。<br>
 Shenzhen · 9 years in software development · Product delivery, practical AI tools for enterprise teams, and troubleshooting.
 
+## 最新演示 / Latest demo
+
+**[ACK Deployment Check](https://github.com/outhsics/ack-deployment-check)** · 只读检查 Kubernetes Deployment，用 Markdown 报告区分部署就绪、异常和无法检查。内置五个合成案例，可在本地复现镜像拉取、探针和调度问题。
+
+Read-only Kubernetes rollout checks with Markdown reports. Run the offline demo with `bash demo/run.sh`.
+
 ## 精选项目 / Selected projects
 
 | 项目 / Project | 用途 / What it does |
