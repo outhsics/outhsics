@@ -1,6 +1,6 @@
 # Terre
 
-深圳 · 9 年开发经验 · [ourship.win](https://ourship.win) · 聚焦产品交付、企业 AI 提效工具与工程排障。<br>
+深圳 · 9 年开发经验 · [ourship.win/about](https://ourship.win/about/) · 聚焦产品交付、企业 AI 提效工具与工程排障。<br>
 Shenzhen · 9 years in software development · Product delivery, practical AI tools for enterprise teams, and troubleshooting.
 
 ## 最新演示 / Latest demo
