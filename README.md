@@ -13,6 +13,8 @@ Read-only Kubernetes rollout checks with Markdown reports. Run the offline demo 
 
 | 项目 / Project | 用途 / What it does |
 | --- | --- |
+| [apexline-wp-theme-kit](https://github.com/outhsics/apexline-wp-theme-kit) | WordPress + WooCommerce 户外 B2B 独立站子主题与询盘套件（[线上演示](https://outdoor-wp.ourship.win/)） / WordPress B2B child theme & quote-basket toolkit ([live demo](https://outdoor-wp.ourship.win/)) |
+| [apexline-social-studio](https://github.com/outhsics/apexline-social-studio) | 一次工厂实拍六端原生分发与 UTM 归因工作台（[线上演示](https://social.ourship.win/)） / Multi-channel B2B social distribution & attribution workbench ([live demo](https://social.ourship.win/)) |
 | [openfang-auto-clip](https://github.com/outhsics/openfang-auto-clip) | Python · AI 辅助的长视频自动切片流程 / AI-assisted pipeline for turning long videos into short clips |
 | [ui-diff-tool](https://github.com/outhsics/ui-diff-tool) | JavaScript · 自动对比设计稿与实现页面，输出 AI 可读的差异 / Compares design specs with implemented pages and produces AI-readable diffs |
 | [claude-code-workflow-trainer](https://github.com/outhsics/claude-code-workflow-trainer) | 中英双语的交互式终端 AI 工作流训练指南 / Bilingual, interactive terminal guide to AI workflows |
